@@ -1,0 +1,11 @@
+{
+  "name": "ohio-shorts-composer",
+  "version": "1.0.0",
+  "description": "Viral Ohio-style meme Shorts composer — beat-synced editing via Remotion, visual style analysis via Claude Vision, and AI prompt generation for cursed content.",
+  "author": {
+    "name": "wangwalk",
+    "url": "https://github.com/wangwalk"
+  },
+  "license": "MIT",
+  "skills": "."
+}
